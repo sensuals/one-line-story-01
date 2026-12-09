@@ -7,9 +7,9 @@ no network, no clock, no randomness, standard library only.
 import os
 
 STORY = (
-    "Every morning Marta left two cups out for her late husband; "
-    "on the first morning she poured only one, she planted the "
-    "second cup in the garden, and by spring it held the first tulip."
+    "Eleven people had a key to her house, one for each person she trusted; "
+    "the morning a key turned and nobody knocked, she changed the lock and "
+    "asked for every key back. Twelve came back."
 )
 
 # The competition gate accepts 1 to 240 UTF-8 characters; keep the
