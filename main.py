@@ -8,9 +8,13 @@ import os
 
 STORY = (
     "Every morning Marta left two cups out for her late husband; "
-    "on the first morning she poured only one, she set the second "
-    "cup in the garden, and by spring it held the first tulip."
+    "on the first morning she poured only one, she planted the "
+    "second cup in the garden, and by spring it held the first tulip."
 )
+
+# The competition gate accepts 1 to 240 UTF-8 characters; keep the
+# fixed story inside it so a careless edit fails here, not on stage.
+assert 1 <= len(STORY) <= 240
 
 
 def main() -> None:
